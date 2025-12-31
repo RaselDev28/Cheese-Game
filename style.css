@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    place-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+    background: url(./img/background.jpg);
+    height: 100vh;
+}
+.container{
+    display: grid;
+    place-items: center;
+    justify-content: center;
+}
+.div{
+    display: flex;
+}
+ul{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+li{
+    list-style: none;
+    display: grid;
+    place-items: center;
+    font-size: 0;
+}
+.box{
+    margin: 0.5px;
+    width: 60px;
+    height: 60px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+}
+h1{
+    margin: 20px;
+    font-size: 1rem;
+    text-align: center;
+    color: black;
+    border: 2px solid blue;
+    padding: 10px;
+    background-color: gray;
+    border-radius: 5px;
+}
+
+#tog{
+    margin: 20px 0px;
+    font-size: 1rem;
+    text-align: left;
+    background-color: #fff;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#reset-btn{
+    /* margin-top: 4px; */
+    text-align: center;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+}
+
+.all-img{
+    width: 50px;
+    position: relative;
+    bottom: 5px;
+}
+
+.all-pown{
+    transform: scale(.7);
+}
+
+.authcont{
+    width: 100vw;
+}
+
+.author{
+    float: right;
+    margin-right: 50px;
+}
